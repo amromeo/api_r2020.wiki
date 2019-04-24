@@ -8,4 +8,5 @@
   * column index
   * column negation
   * helper functions
+  * renaming (with example of rename)
 * filter

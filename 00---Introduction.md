@@ -1,5 +1,6 @@
 ## Intros
 Amrom Introduces everyone
+Goals and objectives for the course
 
 ## Information from the survey
 Amrom presents select graphs from the survey

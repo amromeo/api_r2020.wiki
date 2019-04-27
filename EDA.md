@@ -1,6 +1,7 @@
 Ideas for EDA exercise
 
 ## A few thoughts for EDA from Joe
+
 # Getting oriented to the data
 * column headers
 * data types
@@ -21,7 +22,7 @@ Ideas for EDA exercise
 * volumes by fluid type
 * result distributions for CBCs and BMPs
 
-#Asking questions of the non-lab data
+# Asking questions of the non-lab data
 * religion types and counts
 * percent of patients that are married
 * unique admission types

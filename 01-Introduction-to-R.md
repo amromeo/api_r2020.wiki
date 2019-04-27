@@ -1,14 +1,14 @@
 # Topics covered in the Introduction to R
 
 ## Getting Oriented to R
-* What is R
-* What is RStudio
+* What is R?
+* What is RStudio?
 * RStudio Cloud vs RStudio Desktop
 * Getting logged into RStudio Cloud
 
 ## The Basics of Coding
 * Calculations (basic math in the console)
-* Functions (including the seq() function)
+* Functions (including how to use the seq() function and help documentation)
 * Objects (and creating them)
 * Packages (and how to install them)
 * The tidyverse (and the importance of being tidy)

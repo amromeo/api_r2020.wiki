@@ -15,7 +15,18 @@
   * %in%
 * arrange
   * desc
+* %>%
+  * shortcut key
 * mutate
+  * replace a column
+  * coerce a column data type
+  * data types
+  * ifelse
 * summarize
+  * n()
+  * n_dstinct()
+  * min
+  * max
 * group_by
-*group_by/summarize
+* group_by/summarize
+

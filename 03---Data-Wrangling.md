@@ -22,6 +22,7 @@
   * coerce a column data type
   * data types
   * ifelse
+  * weekdays()
 * summarize
   * n()
   * n_dstinct()

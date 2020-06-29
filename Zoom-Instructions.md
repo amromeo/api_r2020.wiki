@@ -1,6 +1,8 @@
 
 ## Providing Feedback During the Workshop
 
+Occasionally instructors will ask participants to use non-verbal feedback to determine whether the workshop is moving at an appropriate pace or to assess if participants have completed a task. This feedback appears as an icon next to your user name in the participants pane. Example of icons include raise-hand, yes, no, and need a break
+
 To provide nonverbal feedback to the instructors:
 1. Click the Participants button.
 2. Click one of the icons to provide feedback to the host. 
